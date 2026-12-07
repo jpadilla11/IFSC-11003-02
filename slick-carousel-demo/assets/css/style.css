@@ -1,0 +1,9 @@
+.card{
+    height:300px;
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    padding:2rem;
+  background:rgba(0,0,0,.1);
+}
+
+.container{width:90vw;margin:auto;}
